@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Batalha Naval</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Batalha Naval</h1>
+    <p>Atire nos navios inimigos. Clique nas células para atacar!</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="controls">
+        <button id="new-game">Novo jogo</button>
+        <span id="status">Posicionando frota...</span>
+        <span id="shots">Tiros: 0</span>
+        <span id="hits">Acertos: 0</span>
+        <span id="sunk">Afundados: 0/5</span>
+      </div>
+      <div id="board" class="board"></div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Feito com ❤️ e JavaScript. Repo no GitHub.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
